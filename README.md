@@ -1,5 +1,8 @@
 # penta
 
+![GitHub License](https://img.shields.io/github/license/kreier/penta)
+![GitHub Release](https://img.shields.io/github/v/release/kreier/penta)
+
 Documentation, ingestion pipeline, and explorer UI for the **Penta GPU server** — a 5-GPU rig used for AI inference with Ollama in Docker.
 
 🔗 **Live Benchmark Explorer:** [https://kreier.github.io/penta/](https://kreier.github.io/penta/)
